@@ -1,0 +1,16 @@
+Amy Lee
+Email: amy.lee@email.com
+Phone: 222-333-4444
+
+Summary:
+Data scientist with a focus on NLP and deep learning. Experienced in Python, TensorFlow, and data visualization.
+
+Experience:
+- Data Scientist at DataGen (2023-2026)
+- ML Engineer at InsightAI (2020-2023)
+
+Skills:
+Python, TensorFlow, NLP, Deep Learning, Data Visualization
+
+Education:
+Ph.D. in Data Science

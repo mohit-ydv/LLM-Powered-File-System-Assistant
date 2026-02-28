@@ -1,0 +1,17 @@
+John Doe
+Email: john.doe@email.com
+Phone: 123-456-7890
+
+Summary:
+Experienced software engineer with expertise in Python, JavaScript, and cloud technologies. Passionate about building scalable backend systems.
+
+Experience:
+- Backend Developer at TechCorp (2020-2024)
+- Python Developer at DataSoft (2018-2020)
+
+Skills:
+Python, JavaScript, AWS, Docker, SQL
+
+Education:
+B.Tech in Computer Science
+

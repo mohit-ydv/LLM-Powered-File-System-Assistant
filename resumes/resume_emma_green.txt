@@ -1,0 +1,16 @@
+Emma Green
+Email: emma.green@email.com
+Phone: 666-777-8888
+
+Summary:
+Business analyst with strong analytical and communication skills. Experienced in SQL, and data visualization tools.
+
+Experience:
+- Business Analyst at BizInsights (2023-2026)
+- Data Analyst at DataBridge (2020-2023)
+
+Skills:
+Business Analysis, SQL, Data Visualization, Communication
+
+Education:
+MBA in Business Analytics

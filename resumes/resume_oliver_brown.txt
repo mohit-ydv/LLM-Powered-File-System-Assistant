@@ -1,0 +1,16 @@
+Oliver Brown
+Email: oliver.brown@email.com
+Phone: 777-888-9999
+
+Summary:
+Cloud architect with deep experience in AWS, Azure, and GCP. Skilled in Python automation and infrastructure as code.
+
+Experience:
+- Cloud Architect at SkyNet (2020-2026)
+- Solutions Engineer at Cloudify (2017-2020)
+
+Skills:
+AWS, Azure, GCP, Python, Terraform, Automation
+
+Education:
+M.Tech in Cloud Computing

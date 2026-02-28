@@ -1,0 +1,16 @@
+Jane Smith
+Email: jane.smith@email.com
+Phone: 555-123-4567
+
+Summary:
+Full-stack developer with strong experience in React, Node.js, and Python. Interested in AI and machine learning.
+
+Experience:
+- Full Stack Developer at Webify (2021-2025)
+- Software Engineer at AppWorks (2019-2021)
+
+Skills:
+React, Node.js, Python, Machine Learning, SQL
+
+Education:
+M.Sc. in Computer Science

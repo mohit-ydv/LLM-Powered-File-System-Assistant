@@ -1,0 +1,16 @@
+Lisa Wong
+Email: lisa.wong@email.com
+Phone: 444-555-6666
+
+Summary:
+Frontend developer with expertise in UI/UX design, React, and TypeScript. Strong interest in accessibility and web performance.
+
+Experience:
+- Frontend Developer at PixelWorks (2022-2026)
+- UI Designer at CreativeLabs (2019-2022)
+
+Skills:
+React, TypeScript, UI/UX, Accessibility, Web Performance
+
+Education:
+B.Des. in Visual Communication

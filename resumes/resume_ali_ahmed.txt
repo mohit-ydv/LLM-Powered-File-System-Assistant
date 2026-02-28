@@ -1,0 +1,16 @@
+Ali Ahmed
+Email: ali.ahmed@email.com
+Phone: 111-222-3333
+
+Summary:
+Mobile app developer specializing in Android and Flutter. Strong background in UI/UX and cross-platform development.
+
+Experience:
+- Mobile Developer at AppMakers (2022-2026)
+- Android Developer at DroidTech (2019-2022)
+
+Skills:
+Android, Flutter, Dart, UI/UX, Mobile Apps
+
+Education:
+B.Tech in Software Engineering
